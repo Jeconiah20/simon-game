@@ -7,7 +7,7 @@ The game tests the player’s memory by generating an increasing sequence of col
 ---
 
 ## 🚀 Live Demo
-👉 https://YOUR_USERNAME.github.io/simon-game/
+👉https://simon-game-d.netlify.app/
 
 *(Enable GitHub Pages from the repository settings to activate this link)*
 
